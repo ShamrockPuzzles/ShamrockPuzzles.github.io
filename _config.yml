@@ -1,6 +1,0 @@
-theme: jekyll-theme-minimal
-title: Shamrock Puzzles's homepage
-permissions:
-  contents: read
-  pages: write
-  id-token: write
